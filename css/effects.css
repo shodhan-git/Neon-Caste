@@ -161,3 +161,28 @@ body.clear-night{
         0 0 40px white,
         0 0 100px #7ec8ff;
 }
+
+.aqi-box.good{
+    border:1px solid #00ff88;
+    box-shadow:0 0 20px rgba(0,255,136,.5);
+}
+
+.aqi-box.fair{
+    border:1px solid #ffe600;
+    box-shadow:0 0 20px rgba(255,230,0,.5);
+}
+
+.aqi-box.moderate{
+    border:1px solid orange;
+    box-shadow:0 0 20px rgba(255,165,0,.5);
+}
+
+.aqi-box.poor{
+    border:1px solid #ff4444;
+    box-shadow:0 0 20px rgba(255,68,68,.5);
+}
+
+.aqi-box.very-poor{
+    border:1px solid #c84cff;
+    box-shadow:0 0 20px rgba(200,76,255,.5);
+}

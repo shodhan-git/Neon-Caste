@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weatherly</title>
+    <title>Neon ℃ast</title>
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,9 @@
 
 </head>
 <body>
-    <div class="dev-panel">
+    <!-- for testing weather effects, uncomment the below div and click on the buttons to see the effects change.
+    You can also change the icon code in the updateWeatherEffects function to test different icons. -->
+    <!-- <div class="dev-panel">
 
         <button onclick="updateWeatherEffects('Clear','01d')">Sunny</button>
 
@@ -37,17 +39,16 @@
 
         <button onclick="updateWeatherEffects('Clear','01n')">Clear</button>
 
-    </div>
-
+    </div> -->
     <div class="cursor-glow"></div>
     <div class="background"></div>
     <div class="effects"></div>
 
     <main class="container">
 
-        <h1 class="logo">☁ Weatherly</h1>
+        <h1 class="logo">Neon ℃ast</h1>
         <p class="subtitle">
-            Search any city and discover the current weather instantly.
+            Type a city. Decode the atmosphere instantly.
         </p>
 
         <form class="weatherForm">
@@ -124,11 +125,11 @@
                     </div>
                 </div>
 
-                <div class="detail-box">
-                    <span>👁</span>
+                <div class="detail-box aqi-box">
+                    <span>🍃</span>
                     <div>
-                        <h4>Visibility</h4>
-                        <p class="visibility">10 km</p>
+                        <h4>Air Quality</h4>
+                        <p class="aqi">--</p>
                     </div>
                 </div>
             </div>
@@ -153,7 +154,8 @@
     <script src="js/weather.js"></script>
 
     <script src="js/index.js"></script>
-
+    
+    <p class="credit">By Shodhan</p>
 </body>
 </html>
 

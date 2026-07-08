@@ -13,7 +13,9 @@ const description = document.querySelector(".description");
 const humidity = document.querySelector(".humidity");
 const wind = document.querySelector(".wind");
 const feelsLike = document.querySelector(".feelsLike");
-const visibility = document.querySelector(".visibility");
+
+const aqi = document.querySelector(".aqi");
+const aqiBox = document.querySelector(".aqi-box");
 
 const glow = document.querySelector(".cursor-glow");
 const effects = document.querySelector(".effects");

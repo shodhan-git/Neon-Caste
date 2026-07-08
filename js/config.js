@@ -1,1 +1,1 @@
-const apiKey = "29b46b282e2e11cbf4d133f7f31139c3";
+const apiKey = "YOUR_API_KEY";
