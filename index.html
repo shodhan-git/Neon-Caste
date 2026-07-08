@@ -10,10 +10,35 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles.css">
-    
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="stylesheet" href="css/effects.css">
+
+    <link rel="stylesheet" href="css/animations.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="css/cursor.css">
+
+
 </head>
 <body>
+    <div class="dev-panel">
+
+        <button onclick="updateWeatherEffects('Clear','01d')">Sunny</button>
+
+        <button onclick="updateWeatherEffects('Rain','10d')">Rain</button>
+
+        <button onclick="updateWeatherEffects('Snow','13d')">Snow</button>
+
+        <button onclick="updateWeatherEffects('Clouds','03d')">Clouds</button>
+
+        <button onclick="updateWeatherEffects('Thunderstorm','11d')">ThunderStorm</button>
+
+        <button onclick="updateWeatherEffects('Clear','01n')">Clear</button>
+
+    </div>
+
     <div class="cursor-glow"></div>
     <div class="background"></div>
     <div class="effects"></div>
@@ -84,7 +109,7 @@
                 </div>
 
                 <div class="detail-box">
-                    <span>🌬</span>
+                    <span>💨</span>
                     <div>
                         <h4>Wind</h4>
                         <p class="wind">12 km/h</p>
@@ -106,7 +131,6 @@
                         <p class="visibility">10 km</p>
                     </div>
                 </div>
-
             </div>
 
         </section>
@@ -115,10 +139,20 @@
         <div class="errorCard hidden">
             ❌ City not found. Try another location.
         </div>
-
+        
     </main>
 
-    <script src="index.js"></script>
+    <script src="js/config.js"></script>
+
+    <script src="js/dom.js"></script>
+
+    <script src="js/cursor.js"></script>
+
+    <script src="js/effects.js"></script>
+
+    <script src="js/weather.js"></script>
+
+    <script src="js/index.js"></script>
 
 </body>
 </html>
