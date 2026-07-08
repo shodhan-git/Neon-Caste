@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div class="cursor-glow"></div>
+    <div class="background"></div>
+    <div class="effects"></div>
+
+    <main class="container">
+
+        <h1 class="logo">☁ Weatherly</h1>
+        <p class="subtitle">
+            Search any city and discover the current weather instantly.
+        </p>
+
+        <form class="weatherForm">
+
+            <input
+                type="text"
+                class="cityInput"
+                placeholder="🔍 Enter a city..."
+                autocomplete="off"
+            >
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Weather Card -->
+        <section class="weatherCard hidden">
+
+            <div class="top">
+
+                <div class="location">
+
+                    <h2 class="cityName">
+                        Bengaluru
+                    </h2>
+
+                    <p class="date">
+                        Tuesday, 7 July
+                    </p>
+
+                </div>
+
+                <img
+                    src="https://openweathermap.org/img/wn/10d@2x.png"
+                    alt="Weather Icon"
+                    class="weatherIcon"
+                >
+
+            </div>
+
+            <div class="temperature">
+                28°
+            </div>
+
+            <p class="description">
+                Broken Clouds
+            </p>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <div>
+                        <h4>Humidity</h4>
+                        <p class="humidity">68%</p>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌬</span>
+                    <div>
+                        <h4>Wind</h4>
+                        <p class="wind">12 km/h</p>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡</span>
+                    <div>
+                        <h4>Feels Like</h4>
+                        <p class="feelsLike">30°C</p>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <span>👁</span>
+                    <div>
+                        <h4>Visibility</h4>
+                        <p class="visibility">10 km</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Error -->
+        <div class="errorCard hidden">
+            ❌ City not found. Try another location.
+        </div>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
+
+
+
+<!-- <! DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <form class="weatherForm">
+    <input type="text" class="cityInput" placeholder="Enter city">
+    <button type="submit">Get Weather</button>
+    </form>
+
+    <script src="index.js"></script>
+</body>
+</html> -->
