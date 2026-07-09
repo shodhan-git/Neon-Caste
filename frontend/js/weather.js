@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://neon-ast.onrender.com";
 
 async function getWeatherData(city){
 
@@ -37,7 +37,7 @@ async function getWeatherData(city){
 async function getWeatherByLocation(lat, lon){
 
     const apiUrl =
-    `http://127.0.0.1:8000/weather/location?lat=${lat}&lon=${lon}`;
+    `${API_BASE_URL}/weather/location?lat=${lat}&lon=${lon}`;
 
     showLoading();
 
