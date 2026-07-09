@@ -20,6 +20,7 @@
 
     <link rel="stylesheet" href="css/cursor.css">
 
+    <script src="https://unpkg.com/lucide@latest"></script>
 
 </head>
 <body>
@@ -37,7 +38,7 @@
 
         <button onclick="updateWeatherEffects('Thunderstorm','11d')">ThunderStorm</button>
 
-        <button onclick="updateWeatherEffects('Clear','01n')">Clear</button>
+        <button onclick="updateWeatherEffects('Clear','01n')">Night</button>
 
     </div> -->
     <div class="cursor-glow"></div>
@@ -64,8 +65,22 @@
                 Search
             </button>
 
+            <button
+                type="button"
+                class="locationBtn"
+                title="Use my location">
+
+                <i data-lucide="locate-fixed"></i>
+
+            </button>
+
         </form>
 
+        <div class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching weather...</p>
+        </div>
+        
         <!-- Weather Card -->
         <section class="weatherCard hidden">
 
@@ -143,8 +158,6 @@
         
     </main>
 
-    <script src="js/config.js"></script>
-
     <script src="js/dom.js"></script>
 
     <script src="js/cursor.js"></script>
@@ -154,7 +167,7 @@
     <script src="js/weather.js"></script>
 
     <script src="js/index.js"></script>
-    
+
     <p class="credit">By Shodhan</p>
 </body>
 </html>

@@ -382,10 +382,9 @@ body{
 
 .hidden{
 
-    display:none;
+    display:none !important;
 
 }
-
 .dev-panel{
     position:fixed;
     top:20px;
@@ -394,11 +393,9 @@ body{
     gap:10px;
     z-index:9999;
 }
-
 .dev-panel button{
     padding:8px 12px;
 }
-
 .credit {
     position: fixed;
     bottom: 12px;
@@ -406,4 +403,83 @@ body{
     font-size: 12px;
     color: #ffffff55;
     letter-spacing: 0.5px;
+}
+.locationBtn{
+    width:64px;
+    height:58px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border:none;
+    border-radius:14px;
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#00F7FF,#7B2CFF);
+
+    transition:.3s;
+}
+
+.locationBtn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 0 18px cyan,
+        0 0 28px #7B2CFF;
+
+}
+.locationBtn svg{
+    width:28px;
+    height:28px;
+    stroke-width:2.5;
+}
+
+/* ========== Loading ========== */
+
+.loading{
+
+    margin-top:30px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    gap:18px;
+
+}
+
+.spinner{
+
+    width:65px;
+    height:65px;
+
+    border:6px solid rgba(255,255,255,.15);
+
+    border-top:6px solid #00F7FF;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+.loading p{
+
+    color:#cfd6ea;
+
+    font-size:.95rem;
+
+}
+
+@keyframes spin{
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
 }

@@ -19,3 +19,8 @@ const aqiBox = document.querySelector(".aqi-box");
 
 const glow = document.querySelector(".cursor-glow");
 const effects = document.querySelector(".effects");
+
+const locationBtn = document.querySelector(".locationBtn");
+lucide.createIcons();
+
+const loading = document.querySelector(".loading");
