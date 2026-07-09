@@ -1,7 +1,12 @@
 # 🌤️ Neon ℃ast 🌡️
 
-A modern weather application built with **FastAPI** and **Vanilla JavaScript** featuring real-time weather, Air Quality Index (AQI), geolocation support, server-side caching, and rate limiting.
+A modern full-stack weather application built with **FastAPI** and **Vanilla JavaScript** that delivers real-time weather information, Air Quality Index (AQI), and location-based forecasts through a clean, responsive interface.
 
+The project was built to strengthen backend development skills by moving API communication from the client to a secure FastAPI server. It demonstrates practical concepts such as server-side caching, rate limiting, environment variable management, REST API design, geolocation, and full-stack deployment using **Render** and **Vercel**.
+
+Whether searching by city or using your current location, Neon ℃ast provides fast, reliable weather updates while keeping API keys secure and optimizing external API requests.
+
+Live: https://neon-cast.vercel.app
 
 ---
 
@@ -24,25 +29,25 @@ A modern weather application built with **FastAPI** and **Vanilla JavaScript** f
 
 ### Frontend
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Backend
 
-- FastAPI
-- Python
-- CacheTools
-- SlowAPI
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![CacheTools](https://img.shields.io/badge/CacheTools-FF9800?style=for-the-badge)
+![SlowAPI](https://img.shields.io/badge/SlowAPI-DC3545?style=for-the-badge)
 
 ### APIs
 
-- OpenWeather API
+![OpenWeather](https://img.shields.io/badge/OpenWeather-EB6E4B?style=for-the-badge&logo=openweathermap&logoColor=white)
 
 ### Deployment
 
-- Frontend → Vercel
-- Backend → Render
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 ---
 
@@ -87,18 +92,23 @@ A modern weather application built with **FastAPI** and **Vanilla JavaScript** f
 
 ## 📁 Project Structure
 
-```
+```text
 Neon-Cast/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── routes.py
+│   │   ├── services.py
+│   │   ├── config.py
+│   │   └── limiter.py
+│   ├── .gitignore
+│   └── requirements.txt
 │
 ├── frontend/
 │   ├── css/
 │   ├── js/
 │   └── index.html
-│
-├── backend/
-│   ├── app/
-│   ├── requirements.txt
-│   └── main.py
 │
 └── README.md
 ```
